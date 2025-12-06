@@ -65,7 +65,8 @@ const SceneContent = () => {
 
 export default function App() {
   return (
-    <div style={{ width: '100vw', height: '100vh', background: 'linear-gradient(to bottom, #001a0f, #000c07)' }}>
+    <div style={{ width: '100vw', height: '100vh', background: 'linear-gradient(to bottom, #001a0f, #000c07)',
+    cursor: 'grab', }}>
       <Canvas shadows gl={{ antialias: false, toneMappingExposure: 1.1 }}>
         <PerspectiveCamera makeDefault position={[0, 4, 20]} fov={50} />
         
