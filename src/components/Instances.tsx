@@ -3,7 +3,7 @@ import { useFrame } from '@react-three/fiber';
 import * as THREE from 'three';
 import { damp3 } from 'maath/easing';
 import { getChaosPosition, getTreePosition } from '../utils/geometry';
-import { getRandomLuxuryColor, PALETTE } from '../utils/colors';
+import { getRandomLuxuryColor } from '../utils/colors';
 
 // 🎁 装饰物组件
 type InstanceType = 'sphere' | 'box' | 'polaroid';
@@ -39,7 +39,7 @@ const InstancedGroup = ({ type, count, chaosSignal, weight = 1, scale = 1 }: Ins
   }, [count, type]);
 
   // 2. 每一帧更新位置 (动画核心)
-  useFrame((state, delta) => {
+  useFrame((_, delta) => {
     if (!meshRef.current) return;
 
     // 根据物体重量计算阻尼系数 (maath 库的 damp 函数实现丝滑缓冲)

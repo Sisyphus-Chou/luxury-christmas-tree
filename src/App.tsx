@@ -2,7 +2,6 @@ import { useState, useRef, Suspense } from 'react';
 import { Canvas, useFrame } from '@react-three/fiber';
 import { Environment, PerspectiveCamera, ContactShadows, OrbitControls } from '@react-three/drei';
 import { EffectComposer, Bloom, Vignette, ToneMapping } from '@react-three/postprocessing';
-import * as THREE from 'three';
 import { damp } from 'maath/easing';
 
 // 引入刚才做好的组件
